@@ -6,6 +6,7 @@ studiQ is a study-planning app for students that lives in your browser, understa
 
 **Learn more in the [deployment guide](./server/DEPLOY.md)**.
 
+<<<<<<< HEAD
 ## Screenshots
 
 | Today | Schedule | Chat |
@@ -20,6 +21,12 @@ studiQ is a study-planning app for students that lives in your browser, understa
 
 ## Get started
 
+=======
+![](./docs/screens.png)
+
+## Get started
+
+>>>>>>> 5daa44b12e40df8136801313766c2b7176cd30e2
 > \[!NOTE\] studiQ needs Node.js 22.13 or newer and has no npm dependencies, so there is nothing to `npm install`.
 
 For more deployment options, backups, and troubleshooting, see the [deployment guide](./server/DEPLOY.md).
@@ -83,4 +90,8 @@ See our [Privacy Policy](./server/public/privacy.html), served at `/privacy` in 
 
 We have implemented several safeguards to protect your data, including hashed passwords, restricted access to payment proofs and session data, immediate deletion of your data when you delete your account, limited retention of backups, and clear policies against selling data or using third-party trackers.
 
+<<<<<<< HEAD
 For full details, please review our [Terms of Use](./server/public/terms.html) and [Privacy Policy](./server/public/privacy.html).
+=======
+For full details, please review our [Terms of Use](./server/public/terms.html) and [Privacy Policy](./server/public/privacy.html).
+>>>>>>> 5daa44b12e40df8136801313766c2b7176cd30e2
