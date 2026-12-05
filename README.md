@@ -22,7 +22,17 @@ studiQ is a study-planning app for students that lives in your browser, understa
 ## Get started
 
 =======
-![](./docs/screens.png)
+## Screenshots
+
+| Today | Schedule | Chat |
+| :---: | :---: | :---: |
+| ![Today screen](./docs/today.jpg) | ![Schedule screen](./docs/schedule.png) | ![Chat screen](./docs/chat.jpg) |
+| Daily study tasks, timers & 24h free trial status | Weekly strip & hourly study timeline | Built-in study assistant & quick prompts |
+
+| Subscription | Settings | Admin Panel |
+| :---: | :---: | :---: |
+| ![Subscription screen](./docs/subscription.jpg) | ![Settings screen](./docs/settings.png) | ![Admin panel](./docs/admin.png) |
+| Plans, trial progress & Vodafone Cash checkout | Profile, language/theme toggles & account controls | Payment review, trial status & user management |
 
 ## Get started
 
